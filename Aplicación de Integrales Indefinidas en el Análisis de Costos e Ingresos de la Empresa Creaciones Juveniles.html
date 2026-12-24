@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Grupo 3">
+
+<title>Aplicación de Integrales Indefinidas en el Análisis de Costos e Ingresos de la Empresa Creaciones Juveniles</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="Aplicación de Integrales Indefinidas en el Análisis de Costos e Ingresos de la Empresa Creaciones Juveniles_files/libs/clipboard/clipboard.min.js"></script>
+<script src="Aplicación de Integrales Indefinidas en el Análisis de Costos e Ingresos de la Empresa Creaciones Juveniles_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="Aplicación de Integrales Indefinidas en el Análisis de Costos e Ingresos de la Empresa Creaciones Juveniles_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="Aplicación de Integrales Indefinidas en el Análisis de Costos e Ingresos de la Empresa Creaciones Juveniles_files/libs/quarto-html/popper.min.js"></script>
+<script src="Aplicación de Integrales Indefinidas en el Análisis de Costos e Ingresos de la Empresa Creaciones Juveniles_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="Aplicación de Integrales Indefinidas en el Análisis de Costos e Ingresos de la Empresa Creaciones Juveniles_files/libs/quarto-html/anchor.min.js"></script>
+<link href="Aplicación de Integrales Indefinidas en el Análisis de Costos e Ingresos de la Empresa Creaciones Juveniles_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="Aplicación de Integrales Indefinidas en el Análisis de Costos e Ingresos de la Empresa Creaciones Juveniles_files/libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="Aplicación de Integrales Indefinidas en el Análisis de Costos e Ingresos de la Empresa Creaciones Juveniles_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="Aplicación de Integrales Indefinidas en el Análisis de Costos e Ingresos de la Empresa Creaciones Juveniles_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="Aplicación de Integrales Indefinidas en el Análisis de Costos e Ingresos de la Empresa Creaciones Juveniles_files/libs/bootstrap/bootstrap-215b371544c282197b31c8aa00ce3677.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Aplicación de Integrales Indefinidas en el Análisis de Costos e Ingresos de la Empresa Creaciones Juveniles</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Grupo 3 </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="introducción" class="level2">
+<h2 class="anchored" data-anchor-id="introducción">Introducción</h2>
+<p>Las integrales indefinidas son una herramienta matemática que permite encontrar una función original a partir de su derivada. En el ámbito empresarial, son útiles para calcular costos e ingresos totales a partir de funciones marginales. En el presente trabajo se aplicarán las integrales indefinidas mediante dos ejercicios relacionados con la empresa Creaciones Juveniles, con el propósito de comprender cómo varían los costos de producción y los ingresos por ventas según la cantidad de productos fabricados o comercializados.</p>
+</section>
+<section id="ejercicio-1.-costo-total-de-producción-de-camisetas-de-fatiga" class="level2">
+<h2 class="anchored" data-anchor-id="ejercicio-1.-costo-total-de-producción-de-camisetas-de-fatiga"><strong>EJERCICIO 1. Costo total de producción de camisetas de fatiga</strong></h2>
+<section id="planteamiento-del-problema" class="level3">
+<h3 class="anchored" data-anchor-id="planteamiento-del-problema">Planteamiento del problema</h3>
+<p>La empresa <strong>Creaciones Juveniles</strong>, dedicada a la confección y comercialización de uniformes y ropa de trabajo, desea conocer el costo total de producir camisetas de fatiga.</p>
+<p>Para realizar el análisis, se supone que el costo marginal de producción está representado por la siguiente función:</p>
+<p><span class="math display">\[C'(x)=0.04x+6\]</span></p>
+<p>Donde:</p>
+<ul>
+<li><code>C'(x)</code>: costo marginal de producción.</li>
+</ul>
+<!-- -->
+<ul>
+<li><code>x</code>: cantidad de camisetas producidas.</li>
+</ul>
+<!-- -->
+<ul>
+<li><code>C(0)=120</code>: costo fijo de producción, expresado en dólares</li>
+</ul>
+<p><strong>Se pide:</strong></p>
+<ol type="1">
+<li><p>Determinar la función de costo total mediante integrales indefinidas.</p></li>
+<li><p>Calcular el costo total de producir 100 camisetas.</p></li>
+<li><p>Representar gráficamente la función.</p></li>
+<li><p>Interpretar los resultados.</p></li>
+</ol>
+</section>
+</section>
+<section id="resolución-paso-a-paso" class="level2">
+<h2 class="anchored" data-anchor-id="resolución-paso-a-paso">Resolución paso a paso</h2>
+<p><strong>Paso 1. Planteamos la integral</strong></p>
+<p><span class="math display">\[C(x)=\int(0.04x+6)\,dx\]</span></p>
+<p><strong>Paso 2. Aplicamos la propiedad de la suma</strong></p>
+<p><span class="math display">\[C(x)=0.04\int x\,dx+6\int dx\]</span></p>
+<p><strong>Paso 3. Aplicamos las fórmulas de integración</strong></p>
+<p><strong>Recordamos que:</strong></p>
+<p><span class="math display">\[\int x^n\,dx=\frac{x^{n+1}}{n+1}+C\]</span></p>
+<p>Entonces:</p>
+<p><span class="math display">\[C(x)=0.04\left(\frac{x^2}{2}\right)+6x+C\]</span></p>
+<p><strong>Simplificamos:</strong></p>
+<p><span class="math display">\[C(x)=0.02x^2+6x+C\]</span></p>
+<p><strong>Paso 4. Calculamos la constante de integración</strong></p>
+<p><strong>Sabemos que el costo fijo es de $120.</strong></p>
+<p><span class="math display">\[C(0)=120\]</span></p>
+<p><strong>Sustituimos:</strong></p>
+<p><span class="math display">\[120=0.02(0)^2+6(0)+C\]</span></p>
+<p><span class="math display">\[120=C\]</span></p>
+<p><strong>Por lo tanto, la función de costo total es:</strong></p>
+<p><span class="math display">\[\boxed{C(x)=0.02x^2+6x+120}\]</span></p>
+<p><strong>Paso 5. Calculamos el costo de producir 100 camisetas</strong></p>
+<p><span class="math display">\[C(100)=0.02(100)^2+6(100)+120\]</span></p>
+<p><span class="math display">\[C(100)=0.02(10000)+600+120\]</span></p>
+<p><span class="math display">\[C(100)=200+600+120\]</span></p>
+<p><span class="math display">\[\boxed{C(100)=\$920}\]</span></p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># EJERCICIO 1</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Costo total de producción</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="dv">0</span>, <span class="dv">150</span>, <span class="at">by =</span> <span class="dv">1</span>)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>C <span class="ot">&lt;-</span> <span class="fl">0.02</span><span class="sc">*</span>x<span class="sc">^</span><span class="dv">2</span> <span class="sc">+</span> <span class="dv">6</span><span class="sc">*</span>x <span class="sc">+</span> <span class="dv">120</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(x, C,</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>     <span class="at">type =</span> <span class="st">"l"</span>,</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>     <span class="at">col =</span> <span class="st">"blue"</span>,</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>     <span class="at">lwd =</span> <span class="dv">3</span>,</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>     <span class="at">main =</span> <span class="st">"Costo total de producción de camisetas"</span>,</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>     <span class="at">xlab =</span> <span class="st">"Cantidad de camisetas"</span>,</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>     <span class="at">ylab =</span> <span class="st">"Costo total ($)"</span>,</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>     <span class="at">ylim =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">1600</span>))</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="fu">grid</span>()</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="fu">points</span>(<span class="dv">100</span>, <span class="dv">920</span>,</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>       <span class="at">col =</span> <span class="st">"red"</span>,</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>       <span class="at">pch =</span> <span class="dv">19</span>,</span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>       <span class="at">cex =</span> <span class="fl">1.5</span>)</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a><span class="fu">text</span>(<span class="dv">100</span>, <span class="dv">920</span>,</span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>     <span class="st">"100 camisetas = $920"</span>,</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>     <span class="at">pos =</span> <span class="dv">2</span>,</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>     <span class="at">col =</span> <span class="st">"red"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="Aplicación-de-Integrales-Indefinidas-en-el-Análisis-de-Costos-e-Ingresos-de-la-Empresa-Creaciones-Juveniles_files/figure-html/unnamed-chunk-1-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<section id="análisis-del-resultado" class="level3">
+<h3 class="anchored" data-anchor-id="análisis-del-resultado">Análisis del resultado</h3>
+<p>Mediante la integral indefinida se obtuvo la función de costo total de producción de camisetas de fatiga. El resultado indica que producir 100 camisetas representa un costo total de $920, incluyendo los costos fijos. La gráfica muestra que, a medida que aumenta la producción, también aumentan los costos. Este cálculo permite comprender cómo varían los gastos de producción de Creaciones Juveniles según la cantidad de prendas fabricadas.</p>
+</section>
+</section>
+<section id="ejercicio-2.-ingreso-total-por-la-venta-de-uniformes-institucionales" class="level2">
+<h2 class="anchored" data-anchor-id="ejercicio-2.-ingreso-total-por-la-venta-de-uniformes-institucionales">EJERCICIO 2. Ingreso total por la venta de uniformes institucionales</h2>
+<section id="planteamiento-del-problema-1" class="level3">
+<h3 class="anchored" data-anchor-id="planteamiento-del-problema-1">Planteamiento del problema</h3>
+<p>La empresa <strong>Creaciones Juveniles</strong> desea analizar los ingresos que puede obtener mediante la comercialización de uniformes institucionales.</p>
+<p>Para ello, se considera que el ingreso marginal está representado por la siguiente función:</p>
+<p><span class="math display">\[I'(x)=50-0.2x\]</span></p>
+<p>Donde:</p>
+<ul>
+<li><p><code>I'(x)</code>: ingreso marginal.</p></li>
+<li><p><code>x</code>: cantidad de uniformes vendidos.</p></li>
+<li><p><code>I(0)=0</code>: ingreso inicial cuando no se realizan ventas.</p></li>
+</ul>
+<p><strong>Se pide:</strong></p>
+<ol type="1">
+<li><p>Determinar la función de ingreso total mediante integrales indefinidas.</p></li>
+<li><p>Calcular el ingreso total por la venta de 100 uniformes.</p></li>
+<li><p>Representar gráficamente la función.</p></li>
+<li><p>Interpretar los resultados.</p></li>
+</ol>
+</section>
+</section>
+<section id="resolución-paso-a-paso-1" class="level2">
+<h2 class="anchored" data-anchor-id="resolución-paso-a-paso-1">Resolución paso a paso</h2>
+<p><strong>Paso 1. Planteamos la integral</strong></p>
+<p><span class="math display">\[I'(x)=50-0.2x\]</span></p>
+<p><strong>Paso 2. Aplicamos la propiedad de la resta</strong></p>
+<p><span class="math display">\[I(x)=\int 50\,dx-\int 0.2x\,dx\]</span></p>
+<p><strong>Sacamos las constantes:</strong></p>
+<p><span class="math display">\[I(x)=50\int dx-0.2\int x\,dx\]</span></p>
+<p><strong>Paso 3. Aplicamos las fórmulas de integración</strong></p>
+<p><span class="math display">\[I(x)=50x-0.2\left(\frac{x^2}{2}\right)+C\]</span></p>
+<p><strong>Simplificamos:</strong></p>
+<p><span class="math display">\[I(x)=50x-0.1x^2+C\]</span></p>
+<p><strong>Paso 4. Calculamos la constante de integración</strong></p>
+<p><strong>Sabemos que:</strong></p>
+<p><span class="math display">\[I(0)=0\]</span></p>
+<p><strong>Sustituimos:</strong></p>
+<p><span class="math display">\[0=50(0)-0.1(0)^2+C\]</span></p>
+<p><span class="math display">\[0=C\]</span></p>
+<p><strong>Por lo tanto, la función de ingreso total es:</strong></p>
+<p><span class="math display">\[\boxed{I(x)=50x-0.1x^2}\]</span></p>
+<p><strong>Paso 5. Calculamos el ingreso por vender 100 uniformes</strong></p>
+<p><span class="math display">\[I(100)=50(100)-0.1(100)^2\]</span></p>
+<p><span class="math display">\[I(100)=5000-0.1(10000)\]</span></p>
+<p><span class="math display">\[I(100)=5000-1000\]</span></p>
+<p><span class="math display">\[\boxed{I(100)=\$4000}\]</span></p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># EJERCICIO 2</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Ingreso total por venta de uniformes</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="dv">0</span>, <span class="dv">250</span>, <span class="at">by =</span> <span class="dv">1</span>)</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>I <span class="ot">&lt;-</span> <span class="dv">50</span><span class="sc">*</span>x <span class="sc">-</span> <span class="fl">0.1</span><span class="sc">*</span>x<span class="sc">^</span><span class="dv">2</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(x, I,</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>     <span class="at">type =</span> <span class="st">"l"</span>,</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>     <span class="at">col =</span> <span class="st">"darkgreen"</span>,</span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>     <span class="at">lwd =</span> <span class="dv">3</span>,</span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>     <span class="at">main =</span> <span class="st">"Ingreso total por venta de uniformes"</span>,</span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>     <span class="at">xlab =</span> <span class="st">"Cantidad de uniformes vendidos"</span>,</span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>     <span class="at">ylab =</span> <span class="st">"Ingreso total ($)"</span>,</span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>     <span class="at">ylim =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">7000</span>))</span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a><span class="fu">grid</span>()</span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a><span class="fu">points</span>(<span class="dv">100</span>, <span class="dv">4000</span>,</span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a>       <span class="at">col =</span> <span class="st">"blue"</span>,</span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a>       <span class="at">pch =</span> <span class="dv">19</span>,</span>
+<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a>       <span class="at">cex =</span> <span class="fl">1.5</span>)</span>
+<span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a><span class="fu">text</span>(<span class="dv">100</span>, <span class="dv">4000</span>,</span>
+<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a>     <span class="st">"100 uniformes = $4000"</span>,</span>
+<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a>     <span class="at">pos =</span> <span class="dv">2</span>,</span>
+<span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a>     <span class="at">col =</span> <span class="st">"red"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="Aplicación-de-Integrales-Indefinidas-en-el-Análisis-de-Costos-e-Ingresos-de-la-Empresa-Creaciones-Juveniles_files/figure-html/unnamed-chunk-2-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<section id="análisis-del-resultado-1" class="level3">
+<h3 class="anchored" data-anchor-id="análisis-del-resultado-1">Análisis del resultado</h3>
+<p>Mediante la integral indefinida se determinó la función de ingreso total por la venta de uniformes institucionales. El resultado muestra que, al vender 100 uniformes, la empresa obtendría ingresos de $4.000. La gráfica permite observar que los ingresos aumentan conforme se incrementan las ventas, aunque cada uniforme adicional aporta un ingreso menor. Este análisis ayuda a comprender la relación entre la cantidad de productos vendidos y los ingresos que puede generar Creaciones Juveniles.</p>
+</section>
+</section>
+<section id="conclusión-general" class="level2">
+<h2 class="anchored" data-anchor-id="conclusión-general">Conclusión general</h2>
+<p>Los dos ejercicios permiten comprender la utilidad de las integrales indefinidas en las actividades de Creaciones Juveniles. En el primer ejercicio se calculó el costo total de producción y en el segundo se determinaron los ingresos por ventas. Estos procedimientos matemáticos pueden ayudar a la empresa a analizar sus costos e ingresos y comprender cómo cambian según la cantidad de productos fabricados o vendidos.<span class="citation" data-cites="creacionesjuveniles">(<a href="#ref-creacionesjuveniles" role="doc-biblioref">Creaciones Juveniles 2026</a>)</span></p>
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-creacionesjuveniles" class="csl-entry" role="listitem">
+Creaciones Juveniles. 2026. <em>Sitio Web Oficial de Creaciones Juveniles</em>. <a href="https://creacionesjuveniles.com/">https://creacionesjuveniles.com/</a>.
+</div>
+</div></section></div></main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
